@@ -226,12 +226,6 @@ Public registration creates a normal customer account. Follow these steps to cre
   "role": "admin"
 }
 ```
-** this is registered admin for yout testing
-```json
-{
-"email" : bhavya@example.com;
-"password" : password123 }
-```
 
 5. Log out from the application.
 6. Log in again so a new JWT is generated with the updated role.
@@ -330,10 +324,8 @@ The following functionality was manually tested:
 ## 🤖 My AI Usage
 
 - **AI tool used:** ChatGPT
-- **Purpose:** Used for understanding requirements, debugging errors, improving code structure, implementing filters, reviewing authentication and authorization, and preparing documentation.
-- **Review process:** All AI-generated suggestions were reviewed, tested, and modified before being added to the project.
-- **Responsibility:** The final implementation decisions, project integration, testing, and corrections were completed by the developer.
-
+- **Purpose:** AI was primarily used to accelerate development within a limited timeframe. It assisted with debugging errors, improving code structure, implementing filters, and creating most of the frontend interface, allowing me to focus more on backend development, authentication, authorization, and core business logic. All AI-generated code was reviewed, tested, and adapted before integration.
+  
 See [`PROMPTS.md`](./PROMPTS.md) for the session-by-session AI usage history.
 
 ---
