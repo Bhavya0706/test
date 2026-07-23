@@ -109,7 +109,7 @@ car-dealership-inventory/
 │   │   ├── routes/
 │   │   ├── services/
 │   │   ├── validators/
-│   │   └── app.js
+│   │   ├── app.js
 │   │   └── server.js
 │   ├── .env
 │   └── package.json
@@ -211,12 +211,14 @@ http://localhost:5173
 ```
 
 ---
-## this is registered admin for yout testing
-```json
-{
+## 🔑 Test Administrator Credentials
+
+Use the following account to test administrator features:
+
+```text
 Email: bhavya@example.com
 Password: Password123
- }
+```
 ```
 ## 🔐 Administrator Setup
 
