@@ -226,10 +226,23 @@ Public registration creates a normal customer account. Follow these steps to cre
   "role": "admin"
 }
 ```
+** this is registered admin for yout testing
+```json
+{
+"email" : bhavya@example.com;
+"password" : password123 }
+```
 
 5. Log out from the application.
 6. Log in again so a new JWT is generated with the updated role.
 7. The **Admin Dashboard** option will appear in the navigation bar.
+
+## this is registered admin for yout testing
+```json
+{
+"email" : bhavya@example.com;
+"password" : password123 }
+```
 
 > Frontend route protection controls the user interface, while backend authentication and authorization provide the actual security.
 
@@ -355,9 +368,7 @@ See [`PROMPTS.md`](./PROMPTS.md) for the session-by-session AI usage history.
 
 ---
 
-## 📜 Academic Integrity
 
-This project is the author's own implementation and was developed with transparent AI assistance. AI-generated suggestions were manually reviewed, understood, tested, and adapted before being included in the project.
 
 ---
 
