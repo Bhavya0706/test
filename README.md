@@ -110,7 +110,7 @@ car-dealership-inventory/
 │   │   ├── services/
 │   │   ├── validators/
 │   │   └── app.js
-│   │
+│   │   └── server.js
 │   ├── .env
 │   └── package.json
 │
@@ -211,7 +211,13 @@ http://localhost:5173
 ```
 
 ---
-
+## this is registered admin for yout testing
+```json
+{
+Email: bhavya@example.com
+Password: Password123
+ }
+```
 ## 🔐 Administrator Setup
 
 Public registration creates a normal customer account. Follow these steps to create an administrator account:
@@ -231,12 +237,7 @@ Public registration creates a normal customer account. Follow these steps to cre
 6. Log in again so a new JWT is generated with the updated role.
 7. The **Admin Dashboard** option will appear in the navigation bar.
 
-## this is registered admin for yout testing
-```json
-{
-"email" : bhavya@example.com;
-"password" : password123 }
-```
+
 
 > Frontend route protection controls the user interface, while backend authentication and authorization provide the actual security.
 
@@ -287,37 +288,12 @@ The search and filter options can be used separately or together.
 - Role-based middleware protects administrator APIs.
 - Authentication middleware protects purchase operations.
 - User and vehicle input is validated.
-- Invalid vehicle IDs return appropriate errors.
 - Customers cannot purchase out-of-stock vehicles.
 - Stock quantity cannot decrease below zero.
 - Restock quantity must be a positive value.
 - Secrets and database credentials are stored using environment variables.
 - `.env` and `node_modules` are excluded through `.gitignore`.
 
----
-
-## 🧪 Functional Testing
-
-The following functionality was manually tested:
-
-| Test Scenario | Expected Result |
-|---|---|
-| Register with valid information | A new customer account is created |
-| Log in with valid credentials | JWT and user information are returned |
-| Log in with incorrect credentials | Login request is rejected |
-| Browse the inventory | Available vehicles are displayed |
-| Search by make or model | Matching vehicles are displayed |
-| Filter by category | Vehicles from the selected category are displayed |
-| Filter by minimum and maximum price | Vehicles within the price range are displayed |
-| Purchase an available vehicle | Vehicle quantity decreases by one |
-| Purchase an out-of-stock vehicle | Purchase request is rejected |
-| Open the admin page as a customer | Access is denied or redirected |
-| Call an admin API as a customer | API returns `403 Forbidden` |
-| Add a vehicle as an administrator | Vehicle is added successfully |
-| Edit a vehicle as an administrator | Vehicle details are updated |
-| Delete a vehicle as an administrator | Vehicle is deleted |
-| Restock with a valid quantity | Vehicle quantity increases |
-| Restock with an invalid quantity | Request is rejected |
 
 ---
 
@@ -338,16 +314,7 @@ See [`PROMPTS.md`](./PROMPTS.md) for the session-by-session AI usage history.
 - Customer purchase history is not currently available.
 - The application is not currently deployed.
 
----
 
-## 🔮 Future Improvements
-
-- Add customer purchase history.
-- Add automated backend and frontend tests.
-- Add pagination and vehicle sorting.
-- Add an administrator interface for managing user roles.
-- Add email confirmation for successful purchases.
-- Deploy the frontend, backend, and database.
 
 ---
 
